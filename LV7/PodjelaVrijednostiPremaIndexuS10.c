@@ -12,7 +12,7 @@ int main(void){
     double polje[12];
 
     do {
-        printf("Unesite broj elemenata polja (2 < n < 13): ");
+        printf("Unesite broj elemenata polja (5 < q <= 12): ");
         scanf("%d", &q);
     } while(q <= 5 || q > 12);
 
