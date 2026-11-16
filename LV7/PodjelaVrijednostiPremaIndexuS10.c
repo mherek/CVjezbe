@@ -29,7 +29,7 @@ int main(void){
     printf("\nIzmijenjeno polje:\n");
 
     for(int i = 0; i < q; i++) {
-        printf("%.2lf ", polje[i]);
+        printf("%.2f ", polje[i]);
     }
 
     return 0;
