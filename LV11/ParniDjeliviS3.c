@@ -17,7 +17,7 @@ int main(void)
         if (scanf("%d", &m) != 1) {
             return 1;
         }
-    } while (m <= 3 || m > 16);
+    } while (m < 3 || m >= 17);
 
     for (int i = 0; i < m; i++) {
         printf("Unesi %d. element: ", i + 1);
