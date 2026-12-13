@@ -27,7 +27,7 @@ int main(void)
     } while (a == b);
 
     double manji = (a < b) ? a : b;
-    double veci  = (a < b) ? b : a;
+    double veci  = (a > b) ? a : b;
 
     printf("Elementi izmedju %g i %g:\n", manji, veci);
 
